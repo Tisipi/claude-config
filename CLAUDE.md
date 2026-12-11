@@ -18,6 +18,7 @@ It is pushed to GitHub and meant for general use. Before finishing any change:
 - `hooks/`: the git guard hook and its tests
 - `settings/`: the shared part of the user's settings (`settings.shared.json`) and the script that merges it into `~/.claude/settings.json`, with its tests
 - `statusline/`: the status line script (needs `jq`; registered through the shared settings)
+- `docs/`: design notes that are not yet skills or rules (drafts)
 - `tests/`: tests for `setup.sh`
 - `setup.sh`: links the above into `~/.claude/`; update it whenever a folder is added or moved
 - `README.md`: keep structure, usage and the Sources list in sync with reality

@@ -47,6 +47,8 @@ claude-config/
 │   ├── fix-security-issues/   # /fix-security-issues - Fix security vulnerabilities
 │   ├── diagram/           # /diagram - Create architecture diagram
 │   └── repomix/           # /repomix - Generate LLM-friendly repository dump
+├── docs/
+│   └── workflow-design-format.md   # Draft: plain-text design notation for Conductor-style workflows
 └── tests/
     └── test_setup.py      # Runs setup.sh against a throwaway HOME
 ```
@@ -320,6 +322,10 @@ Java documentation (consulted 2026-11-04), used for `rules/java.md`:
 - https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html (dependencyManagement, BOM import)
 - https://docs.gradle.org/current/userguide/toolchains.html (Java toolchains)
 - https://docs.junit.org/6.0.2/release-notes (JUnit 6 requires Java 17)
+
+Workflow design notation (consulted 2026-11-08), used for `docs/workflow-design-format.md`:
+
+- https://plantuml.com/activity-diagram-beta (PlantUML activity diagram syntax)
 
 
 ## Notes and Things to do
